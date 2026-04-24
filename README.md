@@ -46,3 +46,6 @@ Backend:
 ```bash
 cd data-analyst-dashboard
 mvn spring-boot:run
+
+ Frontend Repository
+https://github.com/Sudhanshu-Chandra/ai-data-dashboard-frontend
